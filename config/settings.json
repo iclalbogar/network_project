@@ -1,0 +1,27 @@
+{
+    "network": {
+        "buffer_size": 4096,
+        "socket_timeout": 30.0,
+        "default_port": 9009,
+        "blocking_mode": true,
+        "blocked_ips": [
+            "192.168.1.1"
+        ]
+    },
+    "logging": {
+        "level": "INFO",
+        "max_file_size": 5242880,
+        "backup_count": 3,
+        "log_to_console": true,
+        "log_to_file": true
+    },
+    "error_handling": {
+        "max_retries": 3,
+        "retry_delay": 1.0,
+        "critical_errors": [
+            "ConnectionRefusedError",
+            "ConnectionResetError",
+            "TimeoutError"
+        ]
+    }
+}
